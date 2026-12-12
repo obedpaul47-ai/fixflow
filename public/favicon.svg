@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="fixflow-blue" x1="22" y1="18" x2="72" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A84FF" />
+      <stop offset="100%" stop-color="#0055D4" />
+    </linearGradient>
+    <linearGradient id="fixflow-green" x1="48" y1="34" x2="108" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14D17E" />
+      <stop offset="100%" stop-color="#058A52" />
+    </linearGradient>
+    <linearGradient id="fixflow-check" x1="46" y1="42" x2="106" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19DA85" />
+      <stop offset="100%" stop-color="#079458" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M78 24.5C72.5 20.5 65.5 18 58 18C36.5 18 20 34.8 20 56.2C20 71.5 28.2 81.8 40.5 87.2C32.2 88.2 24.5 84.5 21.5 76.5C17.5 84.2 21.8 94.5 32.5 96.8C41.8 98.8 51.5 94.5 55.2 90.8C41.5 81.5 33.5 69.5 33.5 55.8C33.5 41.2 44.5 30.2 58.8 30.2C66.5 30.2 73.2 33.4 77.8 38.5L84.2 31.5C82.4 28.8 80.3 26.4 78 24.5Z" fill="url(#fixflow-blue)" />
+
+  
+  <path d="M52.5 96.5L63.5 108.5C64.6 109.7 66.4 109.7 67.5 108.5L78.5 96.5C70.2 99.5 60.8 99.5 52.5 96.5Z" fill="#0066E6" />
+
+  
+  <path d="M56 29.5C61.5 26.2 68 24.5 74.8 25.2C91.5 27 103.5 41.2 103.5 58.5C103.5 76.5 89.2 92.8 70.5 99.2C56.8 103.8 41.2 103.2 31.5 97.8C41.5 100.2 54.5 97.5 65.5 90.5C80.5 81 89.5 67.2 89.5 53.5C89.5 40.2 80.2 30.5 66.8 30.5C62.8 30.5 59.2 31.3 56 29.5Z" fill="url(#fixflow-green)" />
+
+  
+  <path d="M44.5 57.5C47.2 54.8 51.5 54.8 54.2 57.5L63.2 66.5C75.5 51.2 92.5 37.8 112.5 31.5C114.2 31 115.2 32.8 113.8 33.8C95.8 45.2 79.8 60.8 67.2 77.8C64.8 81 60.2 81.2 57.5 78.4L44.5 65.2C42.4 63.1 42.4 59.6 44.5 57.5Z" fill="url(#fixflow-check)" />
+
+  
+  <path d="M92.5 31.8C95.2 30.5 98.2 29.6 101.2 29.2" stroke="#14D17E" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M99.5 44.5C102.5 42.2 105.5 40.2 108.5 38.6" stroke="#089E5E" stroke-width="2.8" stroke-linecap="round" />
+</svg>
