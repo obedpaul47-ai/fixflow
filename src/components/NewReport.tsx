@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faLocationDot } from '@fortawesome/free-solid-svg-icons';
 import { createIssue } from '../services/issueService';
 import type { Category, Severity } from '../types/issue';
 import { MapView } from './MapView';
@@ -210,7 +212,14 @@ export function NewReport({ session, onDone }: { session: Session; onDone: () =>
             disabled={locating}
             onClick={() => useCurrentLocation(false)}
           >
-            {locating ? 'Locating…' : '📍 Use Current Location'}
+            {locating ? (
+              'Locating…'
+            ) : (
+              <>
+                <FontAwesomeIcon icon={faLocationDot} style={{ marginRight: '0.45rem' }} />
+                Use Current Location
+              </>
+            )}
           </button>
         </div>
 

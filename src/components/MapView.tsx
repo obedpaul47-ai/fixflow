@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import { icon } from '@fortawesome/fontawesome-svg-core';
+import { faLocationDot } from '@fortawesome/free-solid-svg-icons';
 import type { Issue } from '../types/issue';
 
 const pinIcon = (cls: string, html: string) =>
@@ -166,7 +168,12 @@ export function MapView({
     pin.current?.remove();
     pin.current = null;
     if (picked) {
-      pin.current = L.marker(picked, { icon: pinIcon('picked', '📍') }).addTo(map.current);
+      pin.current = L.marker(picked, {
+        icon: pinIcon(
+          'picked',
+          icon(faLocationDot, { styles: { color: '#ffffff' } }).html.join('')
+        ),
+      }).addTo(map.current);
     }
   }, [picked]);
 

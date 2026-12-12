@@ -1,5 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import type { Session } from '@supabase/supabase-js';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faLocationDot } from '@fortawesome/free-solid-svg-icons';
 import type { Issue, Status } from '../types/issue';
 import { STEPS } from '../types/issue';
 import { ago, displayNameFromEmail } from '../utils/format';
@@ -116,7 +118,8 @@ export function Detail({
         )}
 
         <p className="muted" style={{ marginTop: '0.75rem', fontSize: '0.84rem' }}>
-          📍 {issue.lat.toFixed(5)}, {issue.lng.toFixed(5)}
+          <FontAwesomeIcon icon={faLocationDot} style={{ marginRight: '0.35rem' }} />
+          {issue.lat.toFixed(5)}, {issue.lng.toFixed(5)}
         </p>
 
         {/* Upvote Bar */}

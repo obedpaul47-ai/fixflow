@@ -20,7 +20,11 @@
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family:
+    'Inter',
+    system-ui,
+    -apple-system,
+    sans-serif;
   background: var(--navy-900);
   color: var(--ink-light);
   min-height: 100vh;
@@ -70,7 +74,6 @@ body {
   margin-bottom: 0.45rem;
 }
 
-
 /* ---------- Desktop App Shell ---------- */
 .shell {
   display: grid;
@@ -118,7 +121,9 @@ body {
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.15s, color 0.15s;
+  transition:
+    background 0.15s,
+    color 0.15s;
 }
 
 .nav-item:hover {
@@ -404,7 +409,9 @@ body {
   color: var(--ink-light);
   font: inherit;
   cursor: pointer;
-  transition: border-color 0.15s, background 0.15s;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
 }
 
 .issue-card:hover {
@@ -552,6 +559,11 @@ body {
 .pin.picked {
   background: var(--blue);
   border: 2px solid #ffffff;
+}
+
+.pin.picked svg {
+  width: 13px;
+  height: 13px;
 }
 
 /* ---------- Forms, Panels & Controls ---------- */
@@ -976,7 +988,6 @@ body {
     border-radius: 16px;
     padding: 1rem;
   }
-
 }
 .logout-icon-btn {
   color: #ff8080;
